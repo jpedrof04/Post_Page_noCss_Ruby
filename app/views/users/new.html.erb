@@ -1,0 +1,21 @@
+<h1>Novo Usuario de dorgas</h1>
+
+<%= form_with model: @user do |form| %>
+
+    <div>
+        <%= form.text_field :email, placeholder: "email" %>
+    </div>
+
+    <br>
+
+    <div>
+        <%= form.password_field :password, placeholder: "senha" %>
+    </div>
+
+    <br>
+
+    <div>
+        <%= form.submit "Criar Usuario" %>
+    </div>
+
+    <% end %>

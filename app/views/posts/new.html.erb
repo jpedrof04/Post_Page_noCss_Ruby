@@ -1,0 +1,15 @@
+<h1>Novo Post</h1>
+
+<%= form_with model: @post, local: true do |form| %> <!--cria um formulario e me da o nome de form pra deixar mais legível-->
+    <div>
+        <%= form.text_field :title, placeholder: "Título" %>
+    </div>
+    <div>
+        <%= form.text_area :description, placeholder: "Descrição" %>
+    </div>
+    <div>
+        <%= form.submit "Criar Post" %>
+        <!--o '=' mostra o resultado do codigo ruby, sem isso, o resultado não é exibido-->
+
+    </div>
+<% end %>

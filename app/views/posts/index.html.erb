@@ -1,0 +1,13 @@
+<!-- tipo a bosta do cshtml, tem codigo ruby aq com html -->
+<h1>Feed· Hacker Russo</h1>
+<%= link_to "Novo Post", new_post_path %>
+
+<hr>
+
+<% @posts.each do |post| %> <!-- mostra todos os posts, o |posts| é uma variável que contém todos os posts -->
+    <div style="border: 1px solid black; padding: 10px; margin-bottom: 10px;">
+        <h2><%= post.title %></h2>
+        <hr>
+        <p><%= post.description %></p>
+    </div>
+<% end %>
